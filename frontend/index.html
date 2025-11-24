@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Simple HR Email Tool</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>HR Candidate Email Tool</h1>
+
+      <form id="emailForm" class="card">
+        <label
+          >Candidate Name
+          <input
+            type="text"
+            id="name"
+            required
+            placeholder="e.g. Priya Sharma"
+          />
+        </label>
+
+        <label
+          >Candidate Email
+          <input
+            type="email"
+            id="email"
+            required
+            placeholder="candidate@example.com"
+          />
+        </label>
+
+        <label
+          >Position Applied
+          <input
+            type="text"
+            id="position"
+            required
+            placeholder="Frontend Developer"
+          />
+        </label>
+
+        <div class="radios">
+          <label
+            ><input type="radio" name="status" value="selected" checked />
+            Selected</label
+          >
+          <label
+            ><input type="radio" name="status" value="rejected" />
+            Rejected</label
+          >
+        </div>
+
+        <div class="actions">
+          <button type="button" id="previewBtn">Preview</button>
+          <button type="submit" id="sendBtn">Send Email</button>
+        </div>
+
+        <div id="msg" role="status" aria-live="polite"></div>
+      </form>
+
+      <!-- Preview modal (simple) -->
+      <div id="previewModal" class="modal hidden">
+        <div class="modal-content">
+          <h2>Preview</h2>
+          <pre id="previewText"></pre>
+          <div class="modal-actions">
+            <button id="closePreview">Close</button>
+            <button id="sendFromPreview">Send</button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
